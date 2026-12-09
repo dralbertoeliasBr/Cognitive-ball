@@ -1,0 +1,20 @@
+# Memória CONSCIENTE — DABT P (o que se sabe e se decidiu, explícito)
+Criada em 09/12/2026. Nunca apagar; acrescentar embaixo, com data.
+
+## Regras do teste IAs & HuMaNs (previsões de futebol)
+- Previsão gravada ANTES do jogo; conferência e correção sempre em arquivo novo.
+- 6 linhas: 1 nominal (placar, minutos, autores) · 2 aproximação (P1 chances %, P2 faixas)
+  · 3 fator humano P' · 4 tempo e posição (script) · 5 lance marcante (pontos pela raridade)
+  · 6 tese do jogo (uma frase, nota 0-3).
+- Autor do gol vale pela FUNÇÃO: nome 1 | substituto na função 1 | outro da mesma função 0,5 | outra 0.
+- Sem tempo de corrigir: escalação oficial decide, mecânico.
+- Toda previsão leva um "porquê" escrito antes (o processamento interno não fica guardado).
+- Só fator observável; suspeita sobre pessoa sem prova não entra.
+- Vale em série (10-20 jogos), não em 1 jogo.
+
+## Registro dos jogos
+| # | Jogo | Data | Arquivos | Resultado |
+|---|---|---|---|---|
+| 0 | (previsão antiga "61 saiu 51") | ? | Sounavy vai colar | ? |
+| 1 | Palmeiras x Sundowns | 12/12/2026 | previsoes/2026-12-09*.md (a até n) | conferir sáb 17h |
+| 2 | Bragantino x Ferroviária (fem., ida) | 09/12/2026 | previsoes/2026-12-09o_* | conferir depois |
