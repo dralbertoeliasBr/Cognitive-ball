@@ -18,3 +18,8 @@ Criada em 09/12/2026. Nunca apagar; acrescentar embaixo, com data.
 | 0 | (previsão antiga "61 saiu 51") | ? | Sounavy vai colar | ? |
 | 1 | Palmeiras x Sundowns | 12/12/2026 | previsoes/2026-12-09*.md (a até n) | conferir sáb 17h |
 | 2 | Bragantino x Ferroviária (fem., ida) | 09/12/2026 | previsoes/2026-12-09o_* | conferir depois |
+
+## Atualização 10/12/2026 — resultado do jogo 2
+- Jogo 2: RB Bragantino 0 x 1 Ferroviária (Thayslane, 31'). Conferência: previsoes/2026-12-10_conferencia_jogo2.md
+- Claude: nominal 2/20 · P1 Brier 0,876 · P' Brier 0,874 · P2 2/3 · Linha 4 Brier 0,928 · Lance 0 · Tese 1 (a confirmar)
+- Sounavy: não previu este jogo.

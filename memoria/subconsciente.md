@@ -18,3 +18,13 @@ Aqui ficam sementes: leituras que podem virar regra se a série confirmar.
 - Revanche (eliminado recentemente) pesa pouco na ida, mais na volta. (jogo 2)
 
 ## Lições (preencher depois de cada conferência)
+
+### Lição do jogo 2 (10/12/2026)
+- Experiência em decisões pesou mais que mando de campo. Time tradicional em mata-mata
+  (Ferroviária) foi subestimado. Semente: dar mais peso à "casca" de decisão no fator humano.
+- Revanche: o lado eliminado recentemente venceu a ida fora; minha leitura ("revanche pesa
+  pouco na ida") falhou neste jogo. Manter em observação, não virar regra com 1 jogo.
+- Eu tinha um dado (Ferroviária venceu a volta de outubro, 3x2) e não usei: olhar o jogo
+  mais recente entre os dois, não só quem passou.
+- Previsão de "jogo travado com um gol" acertou a forma, errou o lado: a tese pode acertar
+  a história e errar o vencedor; por isso as linhas são separadas.
