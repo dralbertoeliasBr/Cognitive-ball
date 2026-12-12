@@ -23,3 +23,9 @@ Criada em 09/12/2026. Nunca apagar; acrescentar embaixo, com data.
 - Jogo 2: RB Bragantino 0 x 1 Ferroviária (Thayslane, 31'). Conferência: previsoes/2026-12-10_conferencia_jogo2.md
 - Claude: nominal 2/20 · P1 Brier 0,876 · P' Brier 0,874 · P2 2/3 · Linha 4 Brier 0,928 · Lance 0 · Tese 1 (a confirmar)
 - Sounavy: não previu este jogo.
+
+## Atualização 12/12/2026 — resultado do jogo 1
+- Jogo 1: Palmeiras 0 x 0 Sundowns, Sundowns 5x4 nos pênaltis. Conferência: previsoes/2026-12-12_conferencia.md
+- Nominal: Sounavy 0/20 · Claude 0/20 · Bolinha 33 6/20 (referência)
+- P1 Brier 0,836 · P' 0,806 (melhor) · P2 0/3 · Linha 4 Brier 0,752 · Lances 0 · Tese Claude 0 (a confirmar)
+- Placar da série (2 jogos), P1 x P': P' melhor nos dois (por pouco no jogo 2).
