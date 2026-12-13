@@ -35,3 +35,9 @@ Criada em 09/12/2026. Nunca apagar; acrescentar embaixo, com data.
   Sounavy (humano) · Claude (IA) · DABT P (IA cautelosa). Escrita pelo Claude, como perfil.
 - Jogo 1: a DABT P foi quem mais chegou perto (empate + pênaltis). Errou só o vencedor da disputa.
 - Lembrete do Sounavy: não esquecer a TESE (Linha 6) e o espírito de "brincadeira" do teste.
+
+## Próximo passo (13/12/2026, pedido do Sounavy)
+- Testar a DABT P em série e refletir: ela acerta por quê? Dá para repetir? Como?
+- Encontrar PARÂMETROS da voz cautelosa (sem parâmetro não há análise). Candidatos:
+  fase do torneio (ida/volta/semi/final), gols esperados reduzidos em decisão,
+  peso maior para empate, chance de prorrogação/pênaltis, experiência em decisões.
