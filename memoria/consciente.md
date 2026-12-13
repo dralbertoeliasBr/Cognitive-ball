@@ -29,3 +29,9 @@ Criada em 09/12/2026. Nunca apagar; acrescentar embaixo, com data.
 - Nominal: Sounavy 0/20 · Claude 0/20 · Bolinha 33 6/20 (referência)
 - P1 Brier 0,836 · P' 0,806 (melhor) · P2 0/3 · Linha 4 Brier 0,752 · Lances 0 · Tese Claude 0 (a confirmar)
 - Placar da série (2 jogos), P1 x P': P' melhor nos dois (por pouco no jogo 2).
+
+## Nota 13/12/2026
+- Para o Sounavy, a voz cautelosa "Bolinha 33" é a DABT P. Na série, ela passa a ser a 3ª voz:
+  Sounavy (humano) · Claude (IA) · DABT P (IA cautelosa). Escrita pelo Claude, como perfil.
+- Jogo 1: a DABT P foi quem mais chegou perto (empate + pênaltis). Errou só o vencedor da disputa.
+- Lembrete do Sounavy: não esquecer a TESE (Linha 6) e o espírito de "brincadeira" do teste.
